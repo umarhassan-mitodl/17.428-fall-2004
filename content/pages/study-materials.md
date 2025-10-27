@@ -48,9 +48,9 @@ This text also has useful bibliographical notes at the ends of chapters.
 
 ## Web Sites to Consult
 
-A research guide to Internet resources on American foreign policy. See other web sites referenced there. ({{% resource_link "fd463e86-81df-4bac-8f63-0e6f30a05fae" "PDF" %}})
+A research guide to Internet resources on American foreign policy. See other web sites referenced there. ({{% resource_link "e5c8feed-80d3-4406-9164-e0615b7e3db5" "PDF" %}})
 
-This is the {{% resource_link "80d1579b-9f97-4c4f-a804-64e298da9d0a" "National Security Archive web site" %}}, an excellent source of primary documents about U.S. foreign and security policy.
+This is the {{% resource_link "c8c93668-0c48-4621-bec7-e49c3257382a" "National Security Archive web site" %}}, an excellent source of primary documents about U.S. foreign and security policy.
 
 ## Textbooks and Surveys
 

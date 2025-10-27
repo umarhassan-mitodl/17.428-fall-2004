@@ -196,7 +196,7 @@ The Bush Administration has embraced a general doctrine of preventive war agains
 Lieber, Keir A., and Robert J. Lieber. "The Bush National Security Strategy." *U.S. Foreign Policy Agenda, An Electronic Journal of the U.S. Department of State* 7, no. 4 (December 2002).         
 A friendly summary and assessment of the 2002 U.S. National Security Strategy (NSS), the document that frames the main elements of the strategy selected by the Bush II Administration, including its general doctrine of preventive war (see Sanger, "Bush to Formalize." directly above).
 
-For more discussion of the 2002 U.S. strategy statement see the "{{% resource_link "c58c5954-649c-4003-b2e2-b2931fd7c9b5" "Defense Strategy Review Page" %}}" of the Project on Defense Alternatives.
+For more discussion of the 2002 U.S. strategy statement see the "{{% resource_link "9c4210ce-eeb4-43a1-83f3-4a7d684b660c" "Defense Strategy Review Page" %}}" of the Project on Defense Alternatives.
 
 (H) Ikenberry, G. John. "America's Imperial Ambition." In *AFP,* by Ikenberry. pp. 564-575.         
 Reprinted from Foreign Affairs 81, no. 5 (September/October 2002).         
@@ -262,7 +262,7 @@ The advance of science has a fearsome by product: we are discovering ever more p
 
 We will return to this subject in the last class period in December.
 
-For more on controlling the longterm bioweapons danger see: {{% resource_link "71ff0ad3-c526-4dfc-8451-652fa16b8af9" "The Controlling Dangerous Pathogens Project" %}}.
+For more on controlling the longterm bioweapons danger see: {{% resource_link "c2d932b4-85b5-4678-b0c3-98316972b8c7" "The Controlling Dangerous Pathogens Project" %}}.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 5
@@ -369,11 +369,11 @@ A famous and controversial audit of the contribution of work using rational choi
 
 Also of interest are criticisms of this piece published in the Fall 1999 issue of *International Security*.
 
-Please find online a {{% resource_link "f1c1077b-553b-45a6-92ae-1134c686c6a7" "syllabus" %}} on qualitative methods from the Arizona State University Qualitative Methods Institute (January 2002) and other syllabi on the case method from qualitative methods taught around the country. Check them out to see how the qualitative methods are taught around the country.
+Please find online a {{% resource_link "07762307-0ddb-49bb-9102-53d7ddb19afe" "syllabus" %}} on qualitative methods from the Arizona State University Qualitative Methods Institute (January 2002) and other syllabi on the case method from qualitative methods taught around the country. Check them out to see how the qualitative methods are taught around the country.
 
 In the past the "methods" field in political science was often assumed to consist solely of large-n (statistical) methods. While statistics was a required course at most schools, case study methodology often wasn't even taught. This is changing, as these syllabi illustrate.
 
-For more on {{% resource_link "b5dfded0-9adc-4a58-8a9b-1a4e5e88480b" "Qualitative Methods" %}}.
+For more on {{% resource_link "6ca15daa-1782-4dad-a4a5-5d75758ec021" "Qualitative Methods" %}}.
 
 The Arizona State University Qualitative Methods Institute runs a valuable winter student seminar (all expenses paid). Inquire about it. Maybe you can go.
 
@@ -450,7 +450,7 @@ Adventures in The Archives
 *Weiner, Tim. "Keeping the Secrets that Everyone Knows." New York Times*, October 30, 1994.         
 The JFK library is hiding the record from us.
 
-As preparation for the Adventure please also consult Prof. Marc Trachtenberg's website on {{% resource_link "0b6378cf-6ae9-47a5-a426-657c93202ab2" "history methods" %}}. There look at two memos he wrote on interpreting declassified documents and on how to do Cold War history. They are listed on his home page as "A discussion of declassification analysis," and "A practical guide to doing Cold War history."
+As preparation for the Adventure please also consult Prof. Marc Trachtenberg's website on {{% resource_link "4b22e5dd-23ea-4663-a66a-e7b823dbcd28" "history methods" %}}. There look at two memos he wrote on interpreting declassified documents and on how to do Cold War history. They are listed on his home page as "A discussion of declassification analysis," and "A practical guide to doing Cold War history."
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 10
